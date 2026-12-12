@@ -1,29 +1,18 @@
-﻿# Python
+# Python / Virtualenv
+.venv/
 __pycache__/
 *.py[cod]
-*$py.class
 *.egg-info/
-.venv/
-venv/
-ENV/
 .pytest_cache/
-mlruns/
 
-# Environment & Secrets
+# Environment & local secrets
 .env
 .env.*
-!.env.example
 
-# Node & Frontend
+# Large raw datasets & trained binary artifacts
+data/raw/
+backend/artifacts/
+
+# Node / Vite
 frontend/node_modules/
 frontend/dist/
-frontend/.vite/
-*.log
-
-# Data & OS
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-.DS_Store
-Thumbs.db
